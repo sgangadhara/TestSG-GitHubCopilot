@@ -16,7 +16,7 @@
     "svelte": "^5.39.11",
 
     "astro": "^5.13.5",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.3"
   },
   "devDependencies": {
     "@playwright/test": "^1.55.1",
